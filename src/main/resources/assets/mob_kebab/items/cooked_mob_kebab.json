@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mob_kebab:item/cooked_mob_kebab"
+  }
+}

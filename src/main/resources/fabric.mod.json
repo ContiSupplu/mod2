@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mob_kebab",
+  "version": "${version}",
+  "name": "Mob Kebab",
+  "description": "Skewer mobs, cook them in lava, eat the results. What could go wrong?",
+  "authors": ["MobKebabDev"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/mob_kebab/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mobkebab.MobKebab"],
+    "client": ["com.mobkebab.client.MobKebabClient"]
+  },
+  "mixins": [
+    {
+      "config": "mob_kebab.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

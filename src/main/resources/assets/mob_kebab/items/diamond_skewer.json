@@ -1,0 +1,80 @@
+﻿{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "entries": [
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/diamond_skewer_1_base"
+              },
+              "threshold": 1.0
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/diamond_skewer_2_base"
+              },
+              "threshold": 2.0
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/diamond_skewer_3_base"
+              },
+              "threshold": 3.0
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/diamond_skewer_base"
+          },
+          "property": "minecraft:custom_model_data",
+          "index": 0
+        },
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ]
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "entries": [
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/diamond_skewer_1_in_hand"
+          },
+          "threshold": 1.0
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/diamond_skewer_2_in_hand"
+          },
+          "threshold": 2.0
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/diamond_skewer_3_in_hand"
+          },
+          "threshold": 3.0
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "mob_kebab:item/diamond_skewer_in_hand"
+      },
+      "property": "minecraft:custom_model_data",
+      "index": 0
+    },
+    "property": "minecraft:display_context"
+  }
+}

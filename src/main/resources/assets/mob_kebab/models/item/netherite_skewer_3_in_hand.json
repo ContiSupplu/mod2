@@ -1,0 +1,6 @@
+﻿{
+  "parent": "mob_kebab:item/skewer_in_hand",
+  "textures": {
+    "layer0": "mob_kebab:item/netherite_skewer_3"
+  }
+}

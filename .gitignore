@@ -1,0 +1,17 @@
+# Gradle
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+out/
+
+# Runtime
+run/
+
+# Compiled
+bin/
+
+# Fabric
+.fabric/
