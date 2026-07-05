@@ -1,6 +1,0 @@
-﻿{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "mob_kebab:item/netherite_skewer"
-  }
-}

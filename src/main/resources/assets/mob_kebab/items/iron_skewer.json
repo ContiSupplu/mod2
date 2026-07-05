@@ -1,80 +1,176 @@
-﻿{
+{
   "model": {
     "type": "minecraft:select",
+    "property": "minecraft:display_context",
     "cases": [
       {
-        "model": {
-          "type": "minecraft:range_dispatch",
-          "entries": [
-            {
-              "model": {
-                "type": "minecraft:model",
-                "model": "mob_kebab:item/iron_skewer_1_base"
-              },
-              "threshold": 1.0
-            },
-            {
-              "model": {
-                "type": "minecraft:model",
-                "model": "mob_kebab:item/iron_skewer_2_base"
-              },
-              "threshold": 2.0
-            },
-            {
-              "model": {
-                "type": "minecraft:model",
-                "model": "mob_kebab:item/iron_skewer_3_base"
-              },
-              "threshold": 3.0
-            }
-          ],
-          "fallback": {
-            "type": "minecraft:model",
-            "model": "mob_kebab:item/iron_skewer_base"
-          },
-          "property": "minecraft:custom_model_data",
-          "index": 0
-        },
         "when": [
           "gui",
           "ground",
           "fixed",
           "on_shelf"
-        ]
+        ],
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "entries": [
+            {
+              "threshold": 1,
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/iron_skewer_1_base",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 0,
+                    "default": 13406313
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 2,
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/iron_skewer_2_base",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 0,
+                    "default": 13406313
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 1,
+                    "default": 13406313
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 3,
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/iron_skewer_3_base",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 0,
+                    "default": 13406313
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 1,
+                    "default": 13406313
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 2,
+                    "default": 13406313
+                  }
+                ]
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/iron_skewer_base"
+          }
+        }
       }
     ],
     "fallback": {
       "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
       "entries": [
         {
+          "threshold": 1,
           "model": {
             "type": "minecraft:model",
-            "model": "mob_kebab:item/iron_skewer_1_in_hand"
-          },
-          "threshold": 1.0
+            "model": "mob_kebab:item/iron_skewer_1_in_hand",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 0,
+                "default": 13406313
+              }
+            ]
+          }
         },
         {
+          "threshold": 2,
           "model": {
             "type": "minecraft:model",
-            "model": "mob_kebab:item/iron_skewer_2_in_hand"
-          },
-          "threshold": 2.0
+            "model": "mob_kebab:item/iron_skewer_2_in_hand",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 0,
+                "default": 13406313
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 1,
+                "default": 13406313
+              }
+            ]
+          }
         },
         {
+          "threshold": 3,
           "model": {
             "type": "minecraft:model",
-            "model": "mob_kebab:item/iron_skewer_3_in_hand"
-          },
-          "threshold": 3.0
+            "model": "mob_kebab:item/iron_skewer_3_in_hand",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 0,
+                "default": 13406313
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 1,
+                "default": 13406313
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 2,
+                "default": 13406313
+              }
+            ]
+          }
         }
       ],
       "fallback": {
         "type": "minecraft:model",
         "model": "mob_kebab:item/iron_skewer_in_hand"
-      },
-      "property": "minecraft:custom_model_data",
-      "index": 0
-    },
-    "property": "minecraft:display_context"
+      }
+    }
   }
 }

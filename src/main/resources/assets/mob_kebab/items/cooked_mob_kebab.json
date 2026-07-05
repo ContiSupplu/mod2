@@ -1,6 +1,234 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "mob_kebab:item/cooked_mob_kebab"
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "entries": [
+            {
+              "threshold": 1,
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/cooked_mob_kebab_1_base",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 0,
+                    "default": 10907198
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 2,
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/cooked_mob_kebab_2_base",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 0,
+                    "default": 10907198
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 1,
+                    "default": 10907198
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 3,
+              "model": {
+                "type": "minecraft:model",
+                "model": "mob_kebab:item/cooked_mob_kebab_3_base",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 0,
+                    "default": 10907198
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 1,
+                    "default": 10907198
+                  },
+                  {
+                    "type": "minecraft:custom_model_data",
+                    "index": 2,
+                    "default": 10907198
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": 16777215
+                  }
+                ]
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/cooked_mob_kebab_3_base",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 0,
+                "default": 10907198
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 1,
+                "default": 10907198
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 2,
+                "default": 10907198
+              },
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "entries": [
+        {
+          "threshold": 1,
+          "model": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/cooked_mob_kebab_1_in_hand",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 0,
+                "default": 10907198
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 2,
+          "model": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/cooked_mob_kebab_2_in_hand",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 0,
+                "default": 10907198
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 1,
+                "default": 10907198
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 3,
+          "model": {
+            "type": "minecraft:model",
+            "model": "mob_kebab:item/cooked_mob_kebab_3_in_hand",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": 16777215
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 0,
+                "default": 10907198
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 1,
+                "default": 10907198
+              },
+              {
+                "type": "minecraft:custom_model_data",
+                "index": 2,
+                "default": 10907198
+              }
+            ]
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "mob_kebab:item/cooked_mob_kebab_3_in_hand",
+        "tints": [
+          {
+            "type": "minecraft:constant",
+            "value": 16777215
+          },
+          {
+            "type": "minecraft:custom_model_data",
+            "index": 0,
+            "default": 10907198
+          },
+          {
+            "type": "minecraft:custom_model_data",
+            "index": 1,
+            "default": 10907198
+          },
+          {
+            "type": "minecraft:custom_model_data",
+            "index": 2,
+            "default": 10907198
+          }
+        ]
+      }
+    }
   }
 }

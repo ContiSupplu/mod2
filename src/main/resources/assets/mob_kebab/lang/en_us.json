@@ -4,11 +4,14 @@
   "item.mob_kebab.diamond_skewer": "Diamond Skewer",
   "item.mob_kebab.netherite_skewer": "Netherite Skewer",
   "item.mob_kebab.cooked_mob_kebab": "Cooked Mob Kebab",
-  "tooltip.mob_kebab.skewered": "Skewered:",
-  "tooltip.mob_kebab.slots": "%d/3 slots",
-  "tooltip.mob_kebab.empty": "Empty - hit mobs to impale them!",
+  "tooltip.mob_kebab.skewered": "On the skewer:",
+  "tooltip.mob_kebab.empty": "Empty — hit a mob to skewer it!",
+  "tooltip.mob_kebab.cook_hint": "Toss it into lava or fire to cook!",
   "tooltip.mob_kebab.made_from": "Made from:",
   "tooltip.mob_kebab.eat_gamble": "Eat to receive a random effect!",
   "tooltip.mob_kebab.flavor": "\"What's the worst that could happen?\"",
+  "message.mob_kebab.skewered": "Skewered %s! (%s/%s)",
+  "message.mob_kebab.full": "Skewered %s — the kebab is full!",
+  "message.mob_kebab.grants": "The kebab grants you: %s",
   "itemGroup.mob_kebab": "Mob Kebab"
 }

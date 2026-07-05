@@ -1,6 +1,9 @@
-﻿{
+{
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "mob_kebab:item/iron_skewer_3"
+    "layer0": "mob_kebab:item/iron_skewer",
+    "layer1": "mob_kebab:item/kebab_slot_0",
+    "layer2": "mob_kebab:item/kebab_slot_1",
+    "layer3": "mob_kebab:item/kebab_slot_2"
   }
 }

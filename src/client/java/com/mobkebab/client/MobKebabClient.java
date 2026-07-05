@@ -1,20 +1,18 @@
 package com.mobkebab.client;
 
-import com.mobkebab.client.render.SkeweredMobCache;
 import net.fabricmc.api.ClientModInitializer;
 
 /**
  * Client-side initialization for the Mob Kebab mod.
  *
- * The SpecialModelRenderer for 3D mob display on skewer items is registered
- * via the SpecialModelTypesMixin, which injects into SpecialModelTypes.bootstrap().
- * No explicit registration is needed here.
+ * All skewer visuals are data-driven: item definitions in assets/mob_kebab/items
+ * select between flat GUI sprites and 3D in-hand element models, and per-mob
+ * chunk colors arrive through custom_model_data tints — no custom renderers.
  */
 public class MobKebabClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        // Clear the mob cache when the client initializes
-        SkeweredMobCache.clear();
+        // Nothing to register — visuals are fully data-driven.
     }
 }

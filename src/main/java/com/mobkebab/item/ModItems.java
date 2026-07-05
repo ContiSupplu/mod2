@@ -18,6 +18,7 @@ import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
 import net.minecraft.util.Identifier;
+import net.minecraft.util.Rarity;
 
 import java.util.function.Function;
 
@@ -46,12 +47,14 @@ public class ModItems {
     public static final Item DIAMOND_SKEWER = register("diamond_skewer",
             SkewerItem::new,
             ToolMaterial.DIAMOND.applySwordSettings(new Item.Settings(), 5.0f, -2.2f)
+                    .rarity(Rarity.UNCOMMON)
                     .component(ModComponents.SKEWERED_MOBS, SkeweredMobsComponent.EMPTY)
     );
 
     public static final Item NETHERITE_SKEWER = register("netherite_skewer",
             SkewerItem::new,
             ToolMaterial.NETHERITE.applySwordSettings(new Item.Settings(), 6.0f, -2.1f)
+                    .rarity(Rarity.RARE)
                     .component(ModComponents.SKEWERED_MOBS, SkeweredMobsComponent.EMPTY)
                     // 1.21.2+: DAMAGE_RESISTANT replaces FIRE_RESISTANT
                     .component(DataComponentTypes.DAMAGE_RESISTANT,
@@ -76,7 +79,9 @@ public class ModItems {
             CookedMobKebabItem::new,
             new Item.Settings()
                     .food(KEBAB_FOOD, KEBAB_CONSUMABLE)
+                    .rarity(Rarity.EPIC) // The prize — purple name to match the shimmer
                     .component(ModComponents.SKEWERED_MOBS, SkeweredMobsComponent.EMPTY)
+                    .component(DataComponentTypes.ENCHANTMENT_GLINT_OVERRIDE, true)
                     .maxCount(1) // Each kebab is unique
     );
 

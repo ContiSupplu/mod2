@@ -1,0 +1,7 @@
+{
+  "parent": "mob_kebab:item/skewer_3d_1",
+  "textures": {
+    "skewer": "mob_kebab:item/kebab_stick_3d",
+    "chunk": "mob_kebab:item/kebab_chunk_3d_cooked"
+  }
+}

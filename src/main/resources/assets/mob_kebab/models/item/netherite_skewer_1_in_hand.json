@@ -1,6 +1,7 @@
-﻿{
-  "parent": "mob_kebab:item/skewer_in_hand",
+{
+  "parent": "mob_kebab:item/skewer_3d_1",
   "textures": {
-    "layer0": "mob_kebab:item/netherite_skewer_1"
+    "skewer": "mob_kebab:item/netherite_skewer_3d",
+    "chunk": "mob_kebab:item/kebab_chunk_3d"
   }
 }

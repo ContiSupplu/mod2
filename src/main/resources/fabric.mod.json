@@ -13,12 +13,6 @@
     "main": ["com.mobkebab.MobKebab"],
     "client": ["com.mobkebab.client.MobKebabClient"]
   },
-  "mixins": [
-    {
-      "config": "mob_kebab.client.mixins.json",
-      "environment": "client"
-    }
-  ],
   "depends": {
     "fabricloader": ">=0.18.1",
     "minecraft": "~1.21.11",
